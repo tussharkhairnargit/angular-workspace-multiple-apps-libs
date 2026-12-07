@@ -4,9 +4,9 @@ import { MatButtonModule } from '@angular/material/button';
 import { MatCardModule } from '@angular/material/card';
 import { MatDividerModule } from '@angular/material/divider';
 import { MatInputModule } from '@angular/material/input';
-import { AddItemForm } from '../add-item-form/add-item-form';
+import { AddItemForm } from '../../components/add-item-form/add-item-form';
 import { AddItemContract, AddItemFormEvent, ItemModel } from '../../core/model';
-import { ItemCard } from '../item-card/item-card';
+import { ItemCard } from '../../components/item-card/item-card';
 
 @Component({
   selector: 'app-item-board',
