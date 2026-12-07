@@ -26,3 +26,10 @@ ol.list-container {
     min-height: 70px;
     border-radius: 8px;
 }
+
+@media (max-width: 786px) {
+    .responsive-card {
+        border: none;
+    }
+}
+
